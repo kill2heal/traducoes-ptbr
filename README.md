@@ -2,6 +2,8 @@
 
 Traduções de jogos para português do Brasil, feitas por fãs.
 
+**Traduzido por Emanuel Lima.**
+
 **Para baixar:** abra [Releases](../../releases) ou use o botão de download no site.
 
 | Jogo | Versão |
