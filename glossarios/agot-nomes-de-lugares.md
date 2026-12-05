@@ -6,7 +6,6 @@ Achou um erro? Comente na [coleção da Steam](https://steamcommunity.com/shared
 
 | Inglês | Como ficou |
 |---|---|
-| LISTA (inglês | como ficou) |
 | Aegonfort | Forte de Aegon |
 | Arbor | A Árvore |
 | Ashford | Vaufreixo |
