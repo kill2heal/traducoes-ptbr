@@ -1,0 +1,966 @@
+{
+  "game": "ck3",
+  "name": "Seastar's AGOT Collection + PT-BR",
+  "mods": [
+    {
+      "displayName": "CK3 PT-BR | Tradução Base + DLCs | 100% Traduzido",
+      "enabled": true,
+      "steamId": "3850294006",
+      "position": 0
+    },
+    {
+      "displayName": "A Game of Thrones",
+      "enabled": true,
+      "position": 1,
+      "steamId": "2962333032"
+    },
+    {
+      "displayName": "AGOT Micro",
+      "enabled": true,
+      "position": 2,
+      "steamId": "3254254511"
+    },
+    {
+      "displayName": "AGOT Submod Core",
+      "enabled": true,
+      "position": 3,
+      "steamId": "3034473189"
+    },
+    {
+      "displayName": "AGOT+",
+      "enabled": true,
+      "position": 4,
+      "steamId": "2950245430"
+    },
+    {
+      "displayName": "AGOT+ - Purple Eyes Restoration",
+      "enabled": true,
+      "position": 5,
+      "steamId": "3409168338"
+    },
+    {
+      "displayName": "Legacy Of The Dragon",
+      "enabled": true,
+      "position": 6,
+      "steamId": "3101422928"
+    },
+    {
+      "displayName": "Valyrian Steel",
+      "enabled": true,
+      "position": 7,
+      "steamId": "2962713441"
+    },
+    {
+      "displayName": "More Valyrian Steel",
+      "enabled": true,
+      "position": 8,
+      "steamId": "3573203384"
+    },
+    {
+      "displayName": "Armor of the Kingsguard",
+      "enabled": true,
+      "position": 9,
+      "steamId": "2963453899"
+    },
+    {
+      "displayName": "AGOT Additional Models and Special Buildings",
+      "enabled": true,
+      "position": 10,
+      "steamId": "3319354609"
+    },
+    {
+      "displayName": "Additional Models / AGOT+ Compatch",
+      "enabled": true,
+      "position": 11,
+      "steamId": "3587967020"
+    },
+    {
+      "displayName": "COW-AGOT: 3D Models & Bigger Castles",
+      "enabled": true,
+      "position": 12,
+      "steamId": "2971198450"
+    },
+    {
+      "displayName": "AGOT - Landmarks of Westeros",
+      "enabled": true,
+      "position": 13,
+      "steamId": "3692879370"
+    },
+    {
+      "displayName": "Landmarks of Westeros & COW-AGOT Compatch",
+      "enabled": true,
+      "position": 14,
+      "steamId": "3697008412"
+    },
+    {
+      "displayName": "LoW & Additonal Models and Special Buildings Compatch",
+      "enabled": true,
+      "position": 15,
+      "steamId": "3712620554"
+    },
+    {
+      "displayName": "Congenital Beauty",
+      "enabled": true,
+      "position": 16,
+      "steamId": "2695438942"
+    },
+    {
+      "displayName": "AGOT Clothes Adjustment",
+      "enabled": false,
+      "position": 17,
+      "steamId": "3459771174"
+    },
+    {
+      "displayName": "Better Barbershop",
+      "enabled": false,
+      "position": 18,
+      "steamId": "2220326926"
+    },
+    {
+      "displayName": "Mari's AGOT Makeovers",
+      "enabled": false,
+      "position": 19,
+      "steamId": "3462342647"
+    },
+    {
+      "displayName": "Custom Nickname",
+      "enabled": true,
+      "position": 20,
+      "steamId": "3035543804"
+    },
+    {
+      "displayName": "Faster Transitions",
+      "enabled": true,
+      "position": 21,
+      "steamId": "3437814875"
+    },
+    {
+      "displayName": "Designate Heir - freely",
+      "enabled": true,
+      "position": 22,
+      "steamId": "2869221069"
+    },
+    {
+      "displayName": "Multilingual Education",
+      "enabled": true,
+      "position": 23,
+      "steamId": "2756456587"
+    },
+    {
+      "displayName": "VIET Events - A Flavor and Immersion Event Mod",
+      "enabled": false,
+      "position": 24,
+      "steamId": "2227658180"
+    },
+    {
+      "displayName": "AGOT - Armies of Westeros",
+      "enabled": true,
+      "position": 25,
+      "steamId": "2966543745"
+    },
+    {
+      "displayName": "Armies of Westeros REMASTERED",
+      "enabled": true,
+      "position": 26,
+      "steamId": "3328141802"
+    },
+    {
+      "displayName": "The Red Keep",
+      "enabled": true,
+      "position": 27,
+      "steamId": "3571431456"
+    },
+    {
+      "displayName": "The Red Keep (Hegemony Updates)",
+      "enabled": true,
+      "position": 28,
+      "steamId": "3662281614"
+    },
+    {
+      "displayName": "AGOT - Crowns of Westeros",
+      "enabled": true,
+      "position": 29,
+      "steamId": "2995674648"
+    },
+    {
+      "displayName": "The Golden Company",
+      "enabled": true,
+      "position": 30,
+      "steamId": "3412222811"
+    },
+    {
+      "displayName": "AGOT Citadel University",
+      "enabled": true,
+      "position": 31,
+      "steamId": "3541693392"
+    },
+    {
+      "displayName": "AGOT Great Councils",
+      "enabled": true,
+      "position": 32,
+      "steamId": "3621472324"
+    },
+    {
+      "displayName": "AGOT - Council Experience",
+      "enabled": true,
+      "position": 33,
+      "steamId": "3319167091"
+    },
+    {
+      "displayName": "Duel Overlay",
+      "enabled": true,
+      "position": 34,
+      "steamId": "2636170225"
+    },
+    {
+      "displayName": "AGOT: House Founders",
+      "enabled": true,
+      "position": 35,
+      "steamId": "2967263410"
+    },
+    {
+      "displayName": "AGOT: More Actions",
+      "enabled": true,
+      "position": 36,
+      "steamId": "3059021049"
+    },
+    {
+      "displayName": "AGOT expanded - Death and birth",
+      "enabled": true,
+      "position": 37,
+      "steamId": "3445965581"
+    },
+    {
+      "displayName": "AGOT expanded - Dragons",
+      "enabled": true,
+      "position": 38,
+      "steamId": "3466228580"
+    },
+    {
+      "displayName": "[AGOT] Knights & Banners",
+      "enabled": true,
+      "position": 39,
+      "steamId": "3496313878"
+    },
+    {
+      "displayName": "[AGOT] Knights & Banners (AoW)",
+      "enabled": true,
+      "position": 40,
+      "steamId": "3692949151"
+    },
+    {
+      "displayName": "AGOT - Suggest Dragon Bonding",
+      "enabled": true,
+      "position": 41,
+      "steamId": "3324579171"
+    },
+    {
+      "displayName": "AGOT - Dragon Riders Duel",
+      "enabled": true,
+      "position": 42,
+      "steamId": "3616679470"
+    },
+    {
+      "displayName": "AGOT More Dragon Eggs",
+      "enabled": true,
+      "position": 43,
+      "steamId": "3388366564"
+    },
+    {
+      "displayName": "[LOT] Legitimacy Over Time",
+      "enabled": true,
+      "position": 44,
+      "steamId": "3305687550"
+    },
+    {
+      "displayName": "Succession Crisis",
+      "enabled": true,
+      "position": 45,
+      "steamId": "3713902872"
+    },
+    {
+      "displayName": "AGOT Bookmarked",
+      "enabled": true,
+      "position": 46,
+      "steamId": "3149692324"
+    },
+    {
+      "displayName": "AGOT: Fire and Blood",
+      "enabled": true,
+      "position": 47,
+      "steamId": "3765282284"
+    },
+    {
+      "displayName": "AGOT Dragon Wives",
+      "enabled": true,
+      "position": 48,
+      "steamId": "3541596590"
+    },
+    {
+      "displayName": "AGOT : Seasons of Ice and Fire",
+      "enabled": true,
+      "position": 49,
+      "steamId": "3377641022"
+    },
+    {
+      "displayName": "AGOT Seasons + Bookmarked + Fire and Blood Compatch",
+      "enabled": true,
+      "position": 50,
+      "steamId": "3766971799"
+    },
+    {
+      "displayName": "AGOT Nobility of Westeros",
+      "enabled": true,
+      "position": 51,
+      "steamId": "3664900993"
+    },
+    {
+      "displayName": "AGOT NOW-Season of Ice and Fire Compatch",
+      "enabled": true,
+      "position": 52,
+      "steamId": "3753608966"
+    },
+    {
+      "displayName": "COW-AGOT: Nobility of Westeros Compatch",
+      "enabled": true,
+      "position": 53,
+      "steamId": "3742055253"
+    },
+    {
+      "displayName": "AGOT Fire and Blood - NOW Compatch",
+      "enabled": true,
+      "position": 54,
+      "steamId": "3778473717"
+    },
+    {
+      "displayName": "AGOT - Unbound",
+      "enabled": true,
+      "position": 55,
+      "steamId": "3586934156"
+    },
+    {
+      "displayName": "AGOT - House Modifiers",
+      "enabled": true,
+      "position": 56,
+      "steamId": "3637024006"
+    },
+    {
+      "displayName": "Bloodlines: Legacies of AGOT",
+      "enabled": true,
+      "position": 57,
+      "steamId": "3522779004"
+    },
+    {
+      "displayName": "AGOT: The Knighting Ceremony",
+      "enabled": true,
+      "position": 58,
+      "steamId": "3673468355"
+    },
+    {
+      "displayName": "Oathbound",
+      "enabled": true,
+      "position": 59,
+      "steamId": "3457401824"
+    },
+    {
+      "displayName": "AGOT: The Long Night & Azor Ahai",
+      "enabled": false,
+      "position": 60,
+      "steamId": "3780269495"
+    },
+    {
+      "displayName": "AGOT - Dragonpit For Dukes",
+      "enabled": true,
+      "position": 61,
+      "steamId": "3329680499"
+    },
+    {
+      "displayName": "More Interactive Vassals",
+      "enabled": true,
+      "position": 62,
+      "steamId": "2712590542"
+    },
+    {
+      "displayName": "Faster Activities",
+      "enabled": true,
+      "position": 63,
+      "steamId": "3036454680"
+    },
+    {
+      "displayName": "Battleground Commanders",
+      "enabled": true,
+      "position": 64,
+      "steamId": "3276373926"
+    },
+    {
+      "displayName": "Battle Graphics",
+      "enabled": true,
+      "position": 65,
+      "steamId": "3225355262"
+    },
+    {
+      "displayName": "Battle Graphics AGOT Compatibility Patch",
+      "enabled": true,
+      "position": 66,
+      "steamId": "3235061780"
+    },
+    {
+      "displayName": "BG Other Graphics: Zoom Scale Map",
+      "enabled": true,
+      "position": 67,
+      "steamId": "3232842149"
+    },
+    {
+      "displayName": "BG Other Graphics: ZSM AGOT Compatibility Patch",
+      "enabled": true,
+      "position": 68,
+      "steamId": "3371173142"
+    },
+    {
+      "displayName": "BG Other Graphics: Battleground Commanders",
+      "enabled": true,
+      "position": 69,
+      "steamId": "3369079355"
+    },
+    {
+      "displayName": "BG Other Graphics: BC AGOT Compatibility Patch",
+      "enabled": true,
+      "position": 70,
+      "steamId": "3371609961"
+    },
+    {
+      "displayName": "Battle Events",
+      "enabled": true,
+      "position": 71,
+      "steamId": "3287741117"
+    },
+    {
+      "displayName": "Battle Events - AGOT Compatibility Patch",
+      "enabled": true,
+      "position": 72,
+      "steamId": "3415188429"
+    },
+    {
+      "displayName": "AGOT Courts of Westeros",
+      "enabled": true,
+      "position": 73,
+      "steamId": "3700835663"
+    },
+    {
+      "displayName": "AGOT - Holdings Art",
+      "enabled": true,
+      "position": 74,
+      "steamId": "3013743552"
+    },
+    {
+      "displayName": "Grand Remembrance",
+      "enabled": true,
+      "position": 75,
+      "steamId": "3678529052"
+    },
+    {
+      "displayName": "Grand Remembrance - AGOT Compatibility Submod",
+      "enabled": true,
+      "position": 76,
+      "steamId": "3683507542"
+    },
+    {
+      "displayName": "[1.20] Dynamic Family Portrait",
+      "enabled": false,
+      "position": 77,
+      "steamId": "3608374693"
+    },
+    {
+      "displayName": "Dynamyc Family Portrait (AGOT)",
+      "enabled": false,
+      "position": 78,
+      "steamId": "3609763696"
+    },
+    {
+      "displayName": "Invite Debutantes",
+      "enabled": true,
+      "position": 79,
+      "steamId": "2677152091"
+    },
+    {
+      "displayName": "Invite Nobles",
+      "enabled": true,
+      "position": 80,
+      "steamId": "2686352443"
+    },
+    {
+      "displayName": "Hades' & Fred's AGOT - Dynamic Aesthetics",
+      "enabled": false,
+      "position": 81,
+      "steamId": "3793472366"
+    },
+    {
+      "displayName": "Hades' & Fred's AGOT - Dynamic Aesthetics - Better Barbershop Compatch",
+      "enabled": false,
+      "position": 82,
+      "steamId": "3815803072"
+    },
+    {
+      "displayName": "AGOT - Founder's Seats",
+      "enabled": false,
+      "position": 83,
+      "steamId": "3800801361"
+    },
+    {
+      "displayName": "Clear Notifications",
+      "enabled": true,
+      "position": 84,
+      "steamId": "2261468688"
+    },
+    {
+      "displayName": "Grant Cadet Branch",
+      "enabled": true,
+      "position": 85,
+      "steamId": "3340494852"
+    },
+    {
+      "displayName": "Expanded Court Position - Search and Recruit",
+      "enabled": true,
+      "position": 86,
+      "steamId": "3676293022"
+    },
+    {
+      "displayName": "No Duchy Limit",
+      "enabled": false,
+      "position": 87,
+      "steamId": "2220397689"
+    },
+    {
+      "displayName": "Gift More GOLD",
+      "enabled": true,
+      "position": 88,
+      "steamId": "3439278803"
+    },
+    {
+      "displayName": "Better Population Control",
+      "enabled": true,
+      "position": 89,
+      "steamId": "3425828418"
+    },
+    {
+      "displayName": "AGOT Music++",
+      "enabled": true,
+      "position": 90,
+      "steamId": "3422767115"
+    },
+    {
+      "displayName": "Debug Toggle (Less Invasive)",
+      "enabled": true,
+      "position": 91,
+      "steamId": "2264428428"
+    },
+    {
+      "displayName": "DICM 1.19.0.6",
+      "enabled": false,
+      "position": 92,
+      "steamId": "3810928988"
+    },
+    {
+      "displayName": "DICM - AGOT Compatch",
+      "enabled": false,
+      "position": 93,
+      "steamId": "2996152542"
+    },
+    {
+      "displayName": "CK3 PT-BR - A Game of Thrones | 100% Traduzido",
+      "steamId": "3850704806",
+      "enabled": true,
+      "position": 94
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Submod Core | 100% Traduzido",
+      "steamId": "3851005747",
+      "enabled": true,
+      "position": 95
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT+ | 100% Traduzido",
+      "steamId": "3851006178",
+      "enabled": true,
+      "position": 96
+    },
+    {
+      "displayName": "CK3 PT-BR - Legacy Of The Dragon | 100% Traduzido",
+      "steamId": "3851008879",
+      "enabled": true,
+      "position": 97
+    },
+    {
+      "displayName": "CK3 PT-BR - Valyrian Steel | 100% Traduzido",
+      "steamId": "3851009802",
+      "enabled": true,
+      "position": 98
+    },
+    {
+      "displayName": "CK3 PT-BR - More Valyrian Steel | 100% Traduzido",
+      "steamId": "3851009091",
+      "enabled": true,
+      "position": 99
+    },
+    {
+      "displayName": "CK3 PT-BR - Armor of the Kingsguard | 100% Traduzido",
+      "steamId": "3851006337",
+      "enabled": true,
+      "position": 100
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Additional Models and Special Buildings | 100% Traduzido",
+      "steamId": "3851004305",
+      "enabled": true,
+      "position": 101
+    },
+    {
+      "displayName": "CK3 PT-BR - COW-AGOT: 3D Models & Bigger Castles | 100% Traduzido",
+      "steamId": "3851007222",
+      "enabled": true,
+      "position": 102
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Landmarks of Westeros | 100% Traduzido",
+      "steamId": "3851003780",
+      "enabled": true,
+      "position": 103
+    },
+    {
+      "displayName": "CK3 PT-BR - Landmarks of Westeros & COW-AGOT Compatch | 100% Traduzido",
+      "steamId": "3851008780",
+      "enabled": true,
+      "position": 104
+    },
+    {
+      "displayName": "CK3 PT-BR - Congenital Beauty | 100% Traduzido",
+      "steamId": "3851007082",
+      "enabled": true,
+      "position": 105
+    },
+    {
+      "displayName": "CK3 PT-BR - Better Barbershop | 100% Traduzido",
+      "steamId": "3850386772",
+      "enabled": false,
+      "position": 106
+    },
+    {
+      "displayName": "CK3 PT-BR - Mari's AGOT Makeovers | 100% Traduzido",
+      "steamId": "3851008989",
+      "enabled": false,
+      "position": 107
+    },
+    {
+      "displayName": "CK3 PT-BR - Custom Nickname | 100% Traduzido",
+      "steamId": "3851007332",
+      "enabled": true,
+      "position": 108
+    },
+    {
+      "displayName": "CK3 PT-BR - Designate Heir - freely | 100% Traduzido",
+      "steamId": "3851007435",
+      "enabled": true,
+      "position": 109
+    },
+    {
+      "displayName": "CK3 PT-BR - Multilingual Education | 100% Traduzido",
+      "steamId": "3850397319",
+      "enabled": true,
+      "position": 110
+    },
+    {
+      "displayName": "CK3 PT-BR - VIET Events - A Flavor and Immersion Event Mod | 100% Traduzido",
+      "steamId": "3850400659",
+      "enabled": false,
+      "position": 111
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Armies of Westeros | 100% Traduzido",
+      "steamId": "3851002913",
+      "enabled": true,
+      "position": 112
+    },
+    {
+      "displayName": "CK3 PT-BR - The Red Keep | 100% Traduzido",
+      "steamId": "3851009556",
+      "enabled": true,
+      "position": 113
+    },
+    {
+      "displayName": "CK3 PT-BR - The Red Keep (Hegemony Updates) | 100% Traduzido",
+      "steamId": "3851009674",
+      "enabled": true,
+      "position": 114
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Crowns of Westeros | 100% Traduzido",
+      "steamId": "3851003194",
+      "enabled": true,
+      "position": 115
+    },
+    {
+      "displayName": "CK3 PT-BR - The Golden Company | 100% Traduzido",
+      "steamId": "3851009452",
+      "enabled": true,
+      "position": 116
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Citadel University | 100% Traduzido",
+      "steamId": "3851004582",
+      "enabled": true,
+      "position": 117
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Great Councils | 100% Traduzido",
+      "steamId": "3851004942",
+      "enabled": true,
+      "position": 118
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Council Experience | 100% Traduzido",
+      "steamId": "3851003024",
+      "enabled": true,
+      "position": 119
+    },
+    {
+      "displayName": "CK3 PT-BR - Duel Overlay | 100% Traduzido",
+      "steamId": "3851007859",
+      "enabled": true,
+      "position": 120
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT: House Founders | 100% Traduzido",
+      "steamId": "3851005048",
+      "enabled": true,
+      "position": 121
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT: More Actions | 100% Traduzido",
+      "steamId": "3851005149",
+      "enabled": true,
+      "position": 122
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - More Dragon Events | 100% Traduzido",
+      "steamId": "3851003924",
+      "enabled": true,
+      "position": 123
+    },
+    {
+      "displayName": "CK3 PT-BR - [AGOT] Knights & Banners | 100% Traduzido",
+      "steamId": "3851002771",
+      "enabled": true,
+      "position": 124
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Suggest Dragon Bonding | 100% Traduzido",
+      "steamId": "3851004038",
+      "enabled": true,
+      "position": 125
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Dragon Rider Duels | 100% Traduzido",
+      "steamId": "3851003378",
+      "enabled": true,
+      "position": 126
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT More Dragon Eggs | 100% Traduzido",
+      "steamId": "3851005304",
+      "enabled": true,
+      "position": 127
+    },
+    {
+      "displayName": "CK3 PT-BR - [LOT] Legitimacy Over Time | 100% Traduzido",
+      "steamId": "3850402369",
+      "enabled": true,
+      "position": 128
+    },
+    {
+      "displayName": "CK3 PT-BR - Succession Crisis | 100% Traduzido",
+      "steamId": "3851009329",
+      "enabled": true,
+      "position": 129
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Bookmarked | 100% Traduzido",
+      "steamId": "3851004450",
+      "enabled": true,
+      "position": 130
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT: Fire and Blood | 100% Traduzido",
+      "steamId": "3851004823",
+      "enabled": true,
+      "position": 131
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Dragon Wives | 100% Traduzido",
+      "steamId": "3851004705",
+      "enabled": true,
+      "position": 132
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT : Seasons of Ice and Fire | 100% Traduzido",
+      "steamId": "3851005610",
+      "enabled": true,
+      "position": 133
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT Nobility of Westeros | 100% Traduzido",
+      "steamId": "3851005494",
+      "enabled": true,
+      "position": 134
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Unbound | 100% Traduzido",
+      "steamId": "3851004163",
+      "enabled": true,
+      "position": 135
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - House Modifiers | 100% Traduzido",
+      "steamId": "3851003674",
+      "enabled": true,
+      "position": 136
+    },
+    {
+      "displayName": "CK3 PT-BR - Bloodlines: Legacies of AGOT | 100% Traduzido",
+      "steamId": "3851006935",
+      "enabled": true,
+      "position": 137
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT: The Knighting Ceremony | 100% Traduzido",
+      "steamId": "3851005860",
+      "enabled": true,
+      "position": 138
+    },
+    {
+      "displayName": "CK3 PT-BR - Oathbound | 100% Traduzido",
+      "steamId": "3851009212",
+      "enabled": true,
+      "position": 139
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT: The Long Night & Azor Ahai | 100% Traduzido",
+      "steamId": "3851006034",
+      "enabled": false,
+      "position": 140
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Dragonpit For Dukes | 100% Traduzido",
+      "steamId": "3851003479",
+      "enabled": true,
+      "position": 141
+    },
+    {
+      "displayName": "CK3 PT-BR - More Interactive Vassals | 100% Traduzido",
+      "steamId": "3850395895",
+      "enabled": true,
+      "position": 142
+    },
+    {
+      "displayName": "CK3 PT-BR - Battleground Commanders | 100% Traduzido",
+      "steamId": "3851006714",
+      "enabled": true,
+      "position": 143
+    },
+    {
+      "displayName": "CK3 PT-BR - Battle Graphics | 100% Traduzido",
+      "steamId": "3851006575",
+      "enabled": true,
+      "position": 144
+    },
+    {
+      "displayName": "CK3 PT-BR - Battle Events | 100% Traduzido",
+      "steamId": "3851006441",
+      "enabled": true,
+      "position": 145
+    },
+    {
+      "displayName": "CK3 PT-BR - Grand Remembrance | 100% Traduzido",
+      "steamId": "3850391259",
+      "enabled": true,
+      "position": 146
+    },
+    {
+      "displayName": "CK3 PT-BR - Grand Remembrance - AGOT Compatibility Submod | 100% Traduzido",
+      "steamId": "3851008190",
+      "enabled": true,
+      "position": 147
+    },
+    {
+      "displayName": "CK3 PT-BR - Dynamic Family Portrait | 100% Traduzido",
+      "steamId": "3851002620",
+      "enabled": false,
+      "position": 148
+    },
+    {
+      "displayName": "CK3 PT-BR - Invite Debutantes | 100% Traduzido",
+      "steamId": "3851008546",
+      "enabled": true,
+      "position": 149
+    },
+    {
+      "displayName": "CK3 PT-BR - Invite Nobles | 100% Traduzido",
+      "steamId": "3851008676",
+      "enabled": true,
+      "position": 150
+    },
+    {
+      "displayName": "CK3 PT-BR - Hades' & Fred's AGOT - Dynamic Aesthetics | 100% Traduzido",
+      "steamId": "3851008438",
+      "enabled": false,
+      "position": 151
+    },
+    {
+      "displayName": "CK3 PT-BR - AGOT - Founder's Seats | 100% Traduzido",
+      "steamId": "3851003565",
+      "enabled": false,
+      "position": 152
+    },
+    {
+      "displayName": "CK3 PT-BR - Clear Notifications | 100% Traduzido",
+      "steamId": "3850388976",
+      "enabled": true,
+      "position": 153
+    },
+    {
+      "displayName": "CK3 PT-BR - Grant Cadet Branch | 100% Traduzido",
+      "steamId": "3851008299",
+      "enabled": true,
+      "position": 154
+    },
+    {
+      "displayName": "CK3 PT-BR - Expanded Court Position - Search and Recruit | 100% Traduzido",
+      "steamId": "3851007972",
+      "enabled": true,
+      "position": 155
+    },
+    {
+      "displayName": "CK3 PT-BR - Gift More GOLD | 100% Traduzido",
+      "steamId": "3851008111",
+      "enabled": true,
+      "position": 156
+    },
+    {
+      "displayName": "CK3 PT-BR - Better Population Control | 100% Traduzido",
+      "steamId": "3851006818",
+      "enabled": true,
+      "position": 157
+    },
+    {
+      "displayName": "CK3 PT-BR - DICM 1.19.0.6 | 100% Traduzido",
+      "steamId": "3851007714",
+      "enabled": false,
+      "position": 158
+    },
+    {
+      "displayName": "CK3 PT-BR - DICM - AGOT Compatch | 100% Traduzido",
+      "steamId": "3851007574",
+      "enabled": false,
+      "position": 159
+    }
+  ]
+}
